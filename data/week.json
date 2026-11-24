@@ -1,5 +1,39 @@
 {
-  "generated_at": "2026-11-17T03:32:56.592049+01:00",
-  "target_sunday": "2026-11-22",
-  "races": []
+  "generated_at": "2026-11-24T05:21:01.177669+01:00",
+  "target_sunday": "2026-11-29",
+  "races": [
+    {
+      "category": "F1",
+      "round": 21,
+      "name": "Qatar Grand Prix",
+      "country": "Qatar",
+      "flag": "🇶🇦",
+      "date": "2026-11-29",
+      "sprint": false,
+      "drivers": [
+        "ALB",
+        "ALO",
+        "ANT",
+        "BEA",
+        "BOR",
+        "BOT",
+        "COL",
+        "GAS",
+        "HAD",
+        "HAM",
+        "HUL",
+        "LAW",
+        "LEC",
+        "LIN",
+        "NOR",
+        "OCO",
+        "PER",
+        "PIA",
+        "RUS",
+        "SAI",
+        "STR",
+        "VER"
+      ]
+    }
+  ]
 }
