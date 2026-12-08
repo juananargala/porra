@@ -1,39 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:00:14.558580+01:00",
-  "target_sunday": "2026-12-06",
-  "races": [
-    {
-      "category": "F1",
-      "round": 22,
-      "name": "Abu Dhabi Grand Prix",
-      "country": "UAE",
-      "flag": "🇦🇪",
-      "date": "2026-12-06",
-      "sprint": false,
-      "drivers": [
-        "ALB",
-        "ALO",
-        "ANT",
-        "BEA",
-        "BOR",
-        "BOT",
-        "COL",
-        "GAS",
-        "HAD",
-        "HAM",
-        "HUL",
-        "LAW",
-        "LEC",
-        "LIN",
-        "NOR",
-        "OCO",
-        "PER",
-        "PIA",
-        "RUS",
-        "SAI",
-        "STR",
-        "VER"
-      ]
-    }
-  ]
+  "generated_at": "2026-12-08T07:29:22.826718+01:00",
+  "target_sunday": "2026-12-13",
+  "races": []
 }
